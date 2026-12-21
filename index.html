@@ -135,7 +135,24 @@
 
       <!-- Projects & Open Source -->
       <section id="projects">
-        <h2>Open-Source Projects &amp; Contributions</h2>
+        <h2>Open-Source Projects</h2>
+
+        <div class="pub-row">
+          <div class="pub-thumb">
+            <span class="venue-badge">C++20</span>
+            <img src="./assets/img/kvsim-preview.svg" alt="kvsim Sandbox Eviction &amp; Roofline Ablation" />
+          </div>
+          <div>
+            <div class="pub-title">kvsim: Roofline-Guided KV-Cache, RadixTree &amp; EAGLE-3 Simulator</div>
+            <div class="pub-authors">C++20 · CMake · Zero-Dependency · ASan/UBSan Clean · Analytical H100/A100 Roofline</div>
+            <p class="pub-desc">
+              Cache-line-aligned (<code>alignas(64)</code>) Arena RadixTree, O(1) CoW dual-tier HBM/DRAM slab allocator, full-duplex PCIe Gen5 async prefetch FSM, page-aligned context compaction, and dynamic EAGLE-3 speculative tree verification for multi-turn Coding Agent &amp; GRPO workloads.
+            </p>
+            <div class="pub-links">
+              <a class="btn-pill" href="https://github.com/dslthu/kvsim" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+            </div>
+          </div>
+        </div>
 
         <div class="pub-row">
           <div class="pub-thumb">
@@ -143,21 +160,17 @@
             <img src="./assets/img/tracelab-preview.png" alt="TraceLab Trajectory Inspector" />
           </div>
           <div>
-            <div class="pub-title">TraceLab: Agent Trajectory Observability &amp; Regression Platform</div>
-            <div class="pub-authors">Python · FastAPI · Pydantic v2 · React 18 / TypeScript · Docker · GitHub Actions CI</div>
+            <div class="pub-title">TraceLab v2.0: Agent Trajectory Observability, TRACE Paired Eval &amp; RL Rollout Platform</div>
+            <div class="pub-authors">Python · FastAPI · SQLite WAL · React 18 / TypeScript · Docker · 64 pytest in CI</div>
             <p class="pub-desc">
-              Normalizes heterogeneous OpenHands and OpenAI tool logs into a canonical <code>AgentTrace</code> schema with CoT redaction, evaluates trajectories across 5 ADLC gates and 7 failure rules, diffs candidate vs. baseline runs, and exports shaped <code>(S, A, O, R, done)</code> JSONL rollouts (36 <code>pytest</code> tests in CI).
+              Integrates AAAI 2027 <code>TRACE</code> paired statistical regression (4-term composition shift decomposition, exact DP sign-flip test, Holm CI), file-level causal working-set &amp; multi-turn KV prefix-cache invalidation diagnostics, reward-hacking-proof PBRS + GRPO <code>loss_mask</code> export for <code>verl</code>, and SQLite-WAL cold/hot indexing.
             </p>
             <div class="pub-links">
               <a class="btn-pill" href="https://github.com/dslthu/trace-lab" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+              <a class="btn-pill" href="https://dslthu.github.io/trace-lab/" target="_blank" rel="noopener noreferrer">Live Demo</a>
             </div>
           </div>
         </div>
-
-        <ul class="clean-list">
-          <li><strong>sgl-project/sglang (#57553)</strong> — <code>[Fix] benchmark: Reject --goodput with --rust-client</code></li>
-          <li><strong>vllm-project/vllm (#73900)</strong> — <code>[Docs] Fix the SkyPilot readiness probe in the multi-replica example</code></li>
-        </ul>
       </section>
 
       <!-- Education & Experience -->
