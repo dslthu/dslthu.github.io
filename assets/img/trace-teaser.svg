@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="TRACE Paired Static-to-Loop Evaluation Schematic">
+  <rect width="400" height="240" rx="8" fill="#f8fafc"/>
+  <rect x="14" y="16" width="372" height="208" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Top Regime: Static QA -->
+  <text x="28" y="42" fill="#043361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Static QA</text>
+  <rect x="28" y="52" width="88" height="44" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="72" y="71" text-anchor="middle" fill="#1e3a8a" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">question</text>
+  <text x="72" y="86" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, sans-serif" font-size="10.5">+ context Cq</text>
+
+  <line x1="116" y1="74" x2="144" y2="74" stroke="#64748b" stroke-width="1.4"/>
+  <polygon points="144,70 151,74 144,78" fill="#64748b"/>
+
+  <rect x="152" y="52" width="96" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="200" y="71" text-anchor="middle" fill="#0f172a" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">LLM</text>
+  <text x="200" y="86" text-anchor="middle" fill="#64748b" font-family="-apple-system, sans-serif" font-size="10">no tools</text>
+
+  <line x1="248" y1="74" x2="274" y2="74" stroke="#64748b" stroke-width="1.4"/>
+  <polygon points="274,70 281,74 274,78" fill="#64748b"/>
+
+  <rect x="282" y="56" width="88" height="36" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="326" y="78" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">tau_static</text>
+
+  <!-- Bottom Regime: Tool Loop -->
+  <text x="28" y="122" fill="#043361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Tool Loop</text>
+  <rect x="28" y="132" width="88" height="44" rx="6" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="72" y="151" text-anchor="middle" fill="#115e59" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">question</text>
+  <text x="72" y="166" text-anchor="middle" fill="#0f766e" font-family="-apple-system, sans-serif" font-size="10.5">only (fixed P)</text>
+
+  <line x1="116" y1="154" x2="144" y2="154" stroke="#64748b" stroke-width="1.4"/>
+  <polygon points="144,150 151,154 144,158" fill="#64748b"/>
+
+  <rect x="152" y="132" width="96" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="200" y="151" text-anchor="middle" fill="#0f172a" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">agent &lt;-&gt; repo</text>
+  <text x="200" y="166" text-anchor="middle" fill="#64748b" font-family="-apple-system, sans-serif" font-size="10">verified scope</text>
+
+  <line x1="248" y1="154" x2="274" y2="154" stroke="#64748b" stroke-width="1.4"/>
+  <polygon points="274,150 281,154 274,158" fill="#64748b"/>
+
+  <rect x="282" y="136" width="88" height="36" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.2"/>
+  <text x="326" y="158" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">tau_loop</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="28" y="190" width="342" height="24" rx="5" fill="#043361"/>
+  <text x="199" y="206" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" font-weight="600">Paired Transfer Gap: G = tau_loop - tau_static</text>
+</svg>
